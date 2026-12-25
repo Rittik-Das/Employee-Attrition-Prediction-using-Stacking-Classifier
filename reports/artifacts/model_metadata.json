@@ -1,0 +1,47 @@
+{
+  "project": "Employee Attrition Prediction using Stacking Classifier",
+  "best_model_by_cv_roc_auc": "Simple Stacking",
+  "cv_roc_auc": {
+    "Simple Stacking": 0.8378901992054166,
+    "Nested Stacking": 0.8216536008057747
+  },
+  "optimal_oof_thresholds": {
+    "Simple Stacking": 0.36,
+    "Nested Stacking": 0.22
+  },
+  "dropped_columns": [
+    "EmployeeCount",
+    "Over18",
+    "StandardHours",
+    "EmployeeNumber"
+  ],
+  "engineered_features": [
+    "TenureRatio",
+    "RoleStabilityRatio",
+    "ManagerStabilityRatio",
+    "PromotionStagnation",
+    "IncomePerJobLevel",
+    "AvgSatisfaction",
+    "OverTime_TravelRisk"
+  ],
+  "base_models": [
+    "Random Forest",
+    "Gradient Boosting",
+    "HistGradientBoosting",
+    "Logistic Regression"
+  ],
+  "split_strategy": "Stratified 75/25 (random_state=0)",
+  "imbalance_strategy": "SMOTE inside imblearn Pipeline (per-fold, zero leakage)",
+  "train_shape_encoded": [
+    1102,
+    58
+  ],
+  "test_shape_encoded": [
+    368,
+    58
+  ],
+  "optional_libs": {
+    "xgboost": false,
+    "lightgbm": false
+  }
+}
