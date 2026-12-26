@@ -2,9 +2,6 @@
 
 A reproducible, leak-free end-to-end machine learning project that predicts employee attrition (`Yes` / `No`) on the IBM HR Analytics dataset (`HR_Employee_Attrition.csv`) using a **Stacking Classifier** ensemble. The project compares four diverse tuned Level-0 base models against both a **Simple Stacking Classifier** (Level-1 `LogisticRegression` meta-learner) and a **Nested Stacking Classifier** (Level-2 `LogisticRegression` + Level-3 `SVC` meta-learner).
 
-**Team:** Team Neural Nexus  
-**Pipeline:** 2-part notebook workflow (`01_exploratory_data_analysis.ipynb` → `02_stacking_classifier_modeling.ipynb`)
-
 ---
 
 ## Project Overview
